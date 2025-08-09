@@ -1,1 +1,1 @@
-- Kenneth Solomon
+- Kenneth
